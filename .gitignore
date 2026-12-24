@@ -13,3 +13,10 @@ desktop.ini
 
 # 日志与临时文件
 *.log
+
+# 本地验收证据 / 截图（不提交）
+/docs/
+/examples/
+
+# 本地构建产物（不提交）
+/dist/

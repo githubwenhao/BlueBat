@@ -1,7 +1,30 @@
 [package]
 name = "bluebat"
-version = "0.1.0"
+version = "0.3.0"
 edition = "2021"
 description = "Windows 蓝牙设备电量托盘应用"
 readme = "README.md"
 publish = false
+
+[dependencies]
+tiny-skia = "0.11"
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Devices_Properties",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Dwm",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Shell",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    "Win32_System_SystemInformation",
+    "Win32_System_Time",
+    "Win32_Security",
+    "Foundation",
+    "Foundation_Collections",
+    "Devices_Bluetooth",
+    "Devices_Enumeration",
+] }
