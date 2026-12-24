@@ -1,0 +1,15 @@
+# Rust / Cargo 编译产物
+/target/
+**/*.rs.bk
+*.pdb
+
+# IDE / 编辑器
+.idea/
+.vscode/
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log

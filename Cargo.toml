@@ -1,0 +1,7 @@
+[package]
+name = "bluebat"
+version = "0.1.0"
+edition = "2021"
+description = "Windows 蓝牙设备电量托盘应用"
+readme = "README.md"
+publish = false
